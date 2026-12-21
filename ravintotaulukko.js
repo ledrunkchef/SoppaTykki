@@ -85,6 +85,7 @@ module.exports = [
   { nimi: 'possu', muut: ['porsa', 'sian'], kcal: 160, prot: 20, hh: 0, sok: 0, rasva: 9, kuitu: 0 },
   { nimi: 'broileri', muut: ['kanan', 'kana '], kcal: 115, prot: 22, hh: 0, sok: 0, rasva: 2.5, kuitu: 0 },
   { nimi: 'hirvi', muut: ['hirve', 'hirven'], kcal: 110, prot: 23, hh: 0, sok: 0, rasva: 2, kuitu: 0 },
+  { nimi: 'hirven jauheliha', kcal: 110, prot: 22, hh: 0, sok: 0, rasva: 2.5, kuitu: 0 },
   { nimi: 'kalkkuna', kcal: 110, prot: 23, hh: 0, sok: 0, rasva: 2, kuitu: 0 },
   { nimi: 'guanciale', kcal: 450, prot: 12, hh: 0, sok: 0, rasva: 45, kuitu: 0 },
   { nimi: 'pancetta', kcal: 420, prot: 15, hh: 0.5, sok: 0, rasva: 40, kuitu: 0 },
@@ -204,6 +205,7 @@ module.exports = [
   { nimi: 'valkoviini', kcal: 80, prot: 0.1, hh: 2.5, sok: 1, rasva: 0, kuitu: 0, gDl: 99 },
   { nimi: 'punaviini', kcal: 85, prot: 0.1, hh: 2.5, sok: 0.6, rasva: 0, kuitu: 0, gDl: 99 },
   { nimi: 'kirsch', muut: ['konjakki', 'rommi'], kcal: 250, prot: 0, hh: 0, sok: 0, rasva: 0, kuitu: 0, gDl: 95 },
+  { nimi: 'jaloviina', kcal: 225, prot: 0, hh: 1, sok: 1, rasva: 0, kuitu: 0, gDl: 95 },
   { nimi: 'olut', kcal: 40, prot: 0.4, hh: 3, sok: 0.2, rasva: 0, kuitu: 0, gDl: 100 },
 
   /* ---------- Hedelmät ja marjat ---------- */
@@ -215,6 +217,7 @@ module.exports = [
   { nimi: 'mansik', kcal: 35, prot: 0.7, hh: 6, sok: 5, rasva: 0.4, kuitu: 2, gDl: 65 },
   { nimi: 'mustikka', muut: ['mustikoi'], kcal: 45, prot: 0.6, hh: 7, sok: 7, rasva: 0.6, kuitu: 3.5, gDl: 65 },
   { nimi: 'puolukkahillo', kcal: 180, prot: 0.3, hh: 43, sok: 40, rasva: 0.3, kuitu: 2, gDl: 130 },
+  { nimi: 'mustaherukkahyytelö', kcal: 250, prot: 0.3, hh: 61, sok: 58, rasva: 0.1, kuitu: 1, gDl: 130 },
   { nimi: 'puolukka', muut: ['puolukoi'], kcal: 40, prot: 0.4, hh: 6, sok: 5, rasva: 0.6, kuitu: 3, gDl: 60 },
   { nimi: 'vadelma', muut: ['vadelmi'], kcal: 45, prot: 1.2, hh: 5, sok: 5, rasva: 0.6, kuitu: 5, gDl: 60 },
   { nimi: 'rusina', muut: ['rusino'], kcal: 300, prot: 3, hh: 70, sok: 65, rasva: 0.5, kuitu: 4, gDl: 65 },
